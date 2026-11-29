@@ -20,6 +20,7 @@ corrects themselves.
 | presentation | `presentation/StreamRAG_Theme4_Submission.pptx` (official template, 12 slides); speaker version: `FINAL_PRESENTATION.md` (18 slides) |
 | demo video | _link to be added_ |
 | AI disclosure | `AI_DISCLOSURE.md` (draft of the official form) |
+| research paper | `paper/StreamRAG_Research_Paper.md` (renders on GitHub, with diagrams) and `paper/StreamRAG_Research_Paper.pdf` |
 | results | `FINAL_BENCHMARK_RESULTS/README.md` |
 | checklist | `HACKATHON_FINAL_CHECKLIST.md` |
 
@@ -226,6 +227,7 @@ tests/             tests; tests/fixtures = TEST FIXTURES only
 
 | document | contents |
 |---|---|
+| `paper/StreamRAG_Research_Paper.md` (and `.pdf`) | the full research paper: problem, related work, architecture, methods, how it was built, evaluation, results, ablations, limitations |
 | `FINAL_SOLUTION.md` | the solution in one sentence, three sentences, 30 s, 2 min and 5 min |
 | `FINAL_PROBLEM_STATEMENT.md`, `NOVELTY.md`, `LIMITATIONS.md` | problem, what is new (and what is not), weaknesses |
 | `FINAL_TECHNICAL_EXPLANATION.md` | how every stage works, with module pointers |
